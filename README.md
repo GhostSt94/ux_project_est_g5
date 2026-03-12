@@ -1,6 +1,6 @@
 # 🍽️ SmartMeal – Application de Restauration Intelligente
 
-> Projet Agile – Groupe 5 | Cours : Gestion Agile de Projet | Pr. Youssef Lefdaoui
+> Projet Agile – Groupe 5 | Cours : Gestion Agile de Projet
 
 ## 📋 Description
 
@@ -63,15 +63,6 @@ npm start
 | GET | `/api/reservations` | Mes réservations |
 | GET | `/api/history` | Historique repas |
 | GET | `/api/suggestions` | Suggestions personnalisées |
-
-## 👥 Équipe – Groupe 5
-
-| Membre | Rôle |
-|--------|------|
-| Prénom NOM | Lead Frontend (React) |
-| Prénom NOM | Lead Backend (Node.js) |
-| Prénom NOM | Dev Mobile + QA |
-| Prénom NOM | DevOps + Documentation |
 
 ## 📦 Stack Technique
 
